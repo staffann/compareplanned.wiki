@@ -2,8 +2,7 @@
 ##Plan your activities and compare the plan with your performed activities.
 
 This is a plugin for those who use [http://www.zonefivesoftware.com/sporttracks Sporttracks] as a training analysis tool and want to use standard Sporttracks functionality to enter planned activities but need a way to compare planned and performed activities.
-![](http://compareplanned.googlecode.com/svn/wiki/Pictures/ComparePlanned.png)
-http://compareplanned.googlecode.com/svn/wiki/Pictures/ComparePlanned.png
+![](https://github.com/staffann/compareplanned/blob/master/ComparePlanned.png)
 
 The base is that the user interprets the Sporttracks "My friends activities" category as "My planned activities". By doing so, the user can enter planned activites using the standard user interface, just making sure to choose "My friends activities" or a subcategory thereof for the planned activities. He/she can enter all of the information that is desired for the planned activities just as it can be done for performed activities.
 
